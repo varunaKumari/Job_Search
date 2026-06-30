@@ -1,4 +1,4 @@
-# Job Hunt — MERN Job Portal
+# Job_Search — MERN Job Search 
 
 A full-stack job portal where job seekers can browse and apply for jobs, and recruiters can post jobs and manage applicants. It includes **email OTP verification**, **password reset via OTP**, and **AI-powered job recommendations**.
 
@@ -61,7 +61,7 @@ A full-stack job portal where job seekers can browse and apply for jobs, and rec
 ## 📁 Project Structure
 
 ```
-JOB-PORTAL/
+Job_Search/
 ├── Backend/
 │   ├── controllers/      # Route logic (user, job, company, application)
 │   ├── models/           # Mongoose schemas
@@ -99,7 +99,7 @@ Before you start, make sure you have:
 
 ### 1. Clone / download the project
 ```bash
-cd JOB-PORTAL
+cd Job_Search
 ```
 
 ### 2. Backend setup
@@ -245,12 +245,6 @@ Base URL: `http://localhost:5011`
 - **Can't log in after adding verification** — accounts created before email verification existed may have `isVerified` unset; verify them or update the field in the DB.
 - **`.env` changes not applied** — restart the backend (nodemon does not reload `.env` automatically).
 - **Recommendations not showing** — confirm the `AI_*` values in `.env` and that the backend was restarted.
-
----
-
-## 👤 Author
-
-**Ankit Pathak** — [github.com/ankitpathak62](https://github.com/ankitpathak62)
 
 ---
 
